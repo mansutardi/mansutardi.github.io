@@ -1,0 +1,313 @@
+
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#080b18">
+  <meta name="description" content="Selamat datang di website saya!">
+  <title>Welcome | My Website</title>
+
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: 'Segoe UI', sans-serif;
+      background: #080b18;
+      color: #fff;
+      min-height: 100vh;
+      overflow-x: hidden;
+    }
+
+    body::before {
+      content: "";
+      position: fixed;
+      width: 500px;
+      height: 500px;
+      background: #6538ff;
+      filter: blur(160px);
+      opacity: .25;
+      top: -200px;
+      left: -150px;
+      z-index: -1;
+    }
+
+    body::after {
+      content: "";
+      position: fixed;
+      width: 400px;
+      height: 400px;
+      background: #00c8ff;
+      filter: blur(150px);
+      opacity: .15;
+      bottom: -200px;
+      right: -100px;
+      z-index: -1;
+    }
+
+    nav {
+      width: 100%;
+      padding: 25px 8%;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    .logo {
+      font-size: 21px;
+      font-weight: 800;
+      letter-spacing: 1px;
+    }
+
+    .logo span {
+      color: #8b72ff;
+    }
+
+    nav a {
+      color: #aaa;
+      text-decoration: none;
+      font-size: 14px;
+      transition: .3s;
+    }
+
+    nav a:hover {
+      color: #fff;
+    }
+
+    main {
+      min-height: 80vh;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      padding: 40px 20px;
+      text-align: center;
+    }
+
+    .hero {
+      max-width: 750px;
+      animation: fadeUp 1s ease;
+    }
+
+    .badge {
+      display: inline-block;
+      padding: 9px 18px;
+      border: 1px solid #ffffff25;
+      background: #ffffff0c;
+      border-radius: 50px;
+      color: #b9aaff;
+      font-size: 12px;
+      letter-spacing: 2px;
+      margin-bottom: 30px;
+    }
+
+    h1 {
+      font-size: clamp(42px, 8vw, 76px);
+      font-weight: 800;
+      line-height: 1.12;
+      margin-bottom: 25px;
+    }
+
+    h1 span {
+      background: linear-gradient(90deg, #9d83ff, #53d8ff);
+      -webkit-background-clip: text;
+      background-clip: text;
+      color: transparent;
+    }
+
+    .description {
+      color: #a5a9bd;
+      font-size: 16px;
+      line-height: 1.9;
+      max-width: 550px;
+      margin: 0 auto 35px;
+    }
+
+    .buttons {
+      display: flex;
+      justify-content: center;
+      gap: 15px;
+      flex-wrap: wrap;
+    }
+
+    .btn {
+      padding: 14px 28px;
+      border-radius: 10px;
+      text-decoration: none;
+      font-weight: 600;
+      font-size: 14px;
+      transition: .3s;
+    }
+
+    .primary {
+      background: linear-gradient(90deg, #7555ff, #4b9dff);
+      color: white;
+      box-shadow: 0 5px 25px #7355ff40;
+    }
+
+    .secondary {
+      color: white;
+      border: 1px solid #ffffff30;
+      background: #ffffff08;
+    }
+
+    .btn:hover {
+      transform: translateY(-4px);
+      filter: brightness(1.15);
+    }
+
+    .info {
+      margin-top: 65px;
+      display: flex;
+      justify-content: center;
+      gap: 45px;
+      flex-wrap: wrap;
+    }
+
+    .info-item strong {
+      display: block;
+      font-size: 20px;
+      margin-bottom: 7px;
+    }
+
+    .info-item small {
+      color: #858ba4;
+      font-size: 12px;
+    }
+
+    footer {
+      text-align: center;
+      padding: 25px 15px;
+      color: #777d93;
+      font-size: 12px;
+      border-top: 1px solid #ffffff0c;
+    }
+
+    @keyframes fadeUp {
+      from {
+        opacity: 0;
+        transform: translateY(30px);
+      }
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+
+    @media(max-width: 600px) {
+      nav {
+        padding: 22px 6%;
+      }
+
+      main {
+        min-height: 75vh;
+      }
+
+      .description {
+        font-size: 14px;
+      }
+
+      .info {
+        gap: 25px;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  <nav>
+    <div class="logo">MY<span>WEBSITE.</span></div>
+    <a href="https://github.com/" target="_blank">
+      GitHub ↗
+    </a>
+  </nav>
+
+  <main>
+    <section class="hero">
+
+      <div class="badge">
+        ✦ WELCOME TO MY WEBSITE
+      </div>
+
+      <h1>
+        Hello,<br>
+        Welcome to <span>My World.</span>
+      </h1>
+
+      <p class="description">
+        Selamat datang di website sederhana saya.
+        Sebuah tempat untuk berbagi ide, kreativitas,
+        karya, dan berbagai hal menarik lainnya.
+        Terima kasih sudah berkunjung!
+      </p>
+
+      <div class="buttons">
+        <a href="#about" class="btn primary">
+          Explore Website →
+        </a>
+
+        <a href="https://github.com/" 
+           target="_blank"
+           class="btn secondary">
+          <svg width="16" height="16"
+            viewBox="0 0 24 24"
+            fill="currentColor"
+            style="vertical-align:middle;margin-right:6px">
+            <path d="M12 .5a12 12 0 0 0-3.79 23.39c.6.11.82-.26.82-.58v-2.04c-3.34.73-4.04-1.42-4.04-1.42-.55-1.39-1.33-1.76-1.33-1.76-1.09-.75.08-.74.08-.74 1.2.08 1.84 1.23 1.84 1.23 1.07 1.83 2.8 1.3 3.49.99.11-.77.42-1.3.76-1.6-2.67-.3-5.47-1.34-5.47-5.95 0-1.31.47-2.38 1.24-3.22-.12-.3-.54-1.52.12-3.17 0 0 1.01-.32 3.3 1.23a11.5 11.5 0 0 1 6 0c2.29-1.55 3.3-1.23 3.3-1.23.66 1.65.24 2.87.12 3.17.77.84 1.24 1.91 1.24 3.22 0 4.62-2.8 5.65-5.48 5.95.43.37.81 1.1.81 2.22v3.32c0 .32.22.7.82.58A12 12 0 0 0 12 .5z"/>
+          </svg>
+          Visit GitHub
+        </a>
+      </div>
+
+      <div class="info" id="about">
+        <div class="info-item">
+          <strong>🚀</strong>
+          <small>Creative</small>
+        </div>
+
+        <div class="info-item">
+          <strong>💡</strong>
+          <small>Innovative</small>
+        </div>
+
+        <div class="info-item">
+          <strong>🌐</strong>
+          <small>Open Source</small>
+        </div>
+      </div>
+
+    </section>
+  </main>
+
+  <footer>
+    © <span id="year"></span> My Website.
+    Made with ❤️ and hosted on GitHub Pages.
+    <br><br>
+    <span id="clock"></span>
+  </footer>
+
+  <script>
+    document.getElementById("year").textContent =
+      new Date().getFullYear();
+
+    function updateClock() {
+      const now = new Date();
+
+      document.getElementById("clock").textContent =
+        now.toLocaleTimeString("id-ID", {
+          hour: "2-digit",
+          minute: "2-digit",
+          second: "2-digit"
+        });
+    }
+
+    updateClock();
+    setInterval(updateClock, 1000);
+  </script>
+
+</body>
+</html>
